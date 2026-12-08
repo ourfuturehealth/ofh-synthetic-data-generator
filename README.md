@@ -117,8 +117,12 @@ shape without running the generator:
 
 These files correspond to the current Beta synthetic participant and questionnaire outputs.
 
-- [Participant synthetic data](https://a.storyblok.com/f/228028/x/0b65f5a1fe/participant_synthetic_ourfuturehealth.csv)
-- [Questionnaire synthetic data](https://a.storyblok.com/f/228028/x/b82860f150/questionnaire_synthetic_ourfuturehealth.csv)
+- [Participant synthetic data](https://a.storyblok.com/f/228028/x/bbed93f1fb/participant_synthetic_ourfuturehealth.csv)
+- [Questionnaire synthetic data](https://a.storyblok.com/f/228028/x/b5b6633839/questionnaire_synthetic_ourfuturehealth.csv)
+- [HES Admitted Patient Care synthetic data](https://a.storyblok.com/f/228028/x/8191c1fb39/linked_nhse_eng_inpat_synthetic_outfuturehealth.csv)
+- [HES Outpatient synthetic data](https://a.storyblok.com/f/228028/x/c97b191376/linked_nhse_eng_outpat_synthetic_ourfuturehealth.csv)
+- [HES Accident & Emergency synthetic data](https://a.storyblok.com/f/228028/x/f2fdfdba7f/linked_nhse_eng_ed_synthetic_ourfuturehealth.csv)
+- [Deaths synthetic data](https://a.storyblok.com/f/228028/x/9ff40ab385/linked_nhse_engwal_deaths_synthetic_ourfuturehealth.csv)
 
 Before using these files, see [Reading The Outputs](outputs/README.md#reading-the-outputs)
 for notes on synthetic markers, blank values, coded values and date handling.
